@@ -1,0 +1,26 @@
+ARTIFICIAL INTELLIGENCE
+Artificial Intelligence (AI) is a field of computer science focused on creating systems that can perform tasks that normally require human intelligence. These tasks include learning, reasoning, problem solving, understanding language, and recognizing patterns.
+MACHINE LEARNING
+Machine Learning (ML) is a branch of Artificial Intelligence that allows computers to learn patterns from data and make predictions or decisions without being explicitly programmed for every task.
+Common types of Machine Learning include supervised learning, unsupervised learning, and reinforcement learning.
+DEEP LEARNING
+Deep Learning is a subfield of Machine Learning that uses artificial neural networks with multiple layers to learn complex patterns from large amounts of data.
+Deep Learning is widely used in computer vision, speech recognition, and Natural Language Processing.
+NATURAL LANGUAGE PROCESSING
+Natural Language Processing (NLP) is a field of Artificial Intelligence that focuses on enabling computers to understand, process, and generate human language.
+Applications of NLP include text classification, translation, sentiment analysis, chatbots, and question answering.
+LARGE LANGUAGE MODELS
+Large Language Models (LLMs) are AI models trained on large amounts of text data. They can understand and generate human-like text.
+LLMs can be used for tasks such as answering questions, summarizing text, generating code, and conversational assistants.
+RETRIEVAL-AUGMENTED GENERATION
+Retrieval-Augmented Generation (RAG) is a technique that combines information retrieval with text generation.
+In a RAG system, relevant information is retrieved from an external knowledge source and provided to a language model. The model then uses the retrieved information to generate an answer.
+RAG can help language models answer questions using specific or updated information that may not be contained in the model's original training data.
+AI AGENTS
+An AI Agent is a system that can perceive a user's request, reason about what action is needed, use available tools or sources, and produce a result.
+Unlike a simple chatbot, an Agent can make decisions about which tools or actions to use to complete a task.
+Examples of tools an AI Agent can use include calculators, search systems, databases, APIs, and knowledge bases.
+AI AGENT VS CHATBOT
+A traditional chatbot mainly receives a message and generates a response.
+An AI Agent can go beyond generating text. It can analyze a request, decide what action is appropriate, use tools or external information, and then provide a final response.
+For example, an AI Agent may use a calculator for a mathematical question and use a knowledge base for a question about Artificial Intelligence.
